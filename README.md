@@ -1,0 +1,1 @@
+plataforma online de juego 1v1 basada en el juego *adivina quien?*. Permite la creación de tableros personalizados, y estos pueden ser publicados y usados por otres usuaries.
